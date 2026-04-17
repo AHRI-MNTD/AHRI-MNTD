@@ -5,7 +5,7 @@ The Malaria and NTD Research Division (MNTD) at the Armauer Hansen Research Inst
 
 🔬 Our Research Focus</br>
 - Malaria genomics and molecular surveillance — population structure, drug‑resistance markers, transmission dynamics, and genomic epidemiology.
-- Neglected tropical diseases (NTDs) — diagnostics, surveillance systems, and operational research for diseases of poverty.
+- Neglected tropical diseases (NTDs) — diagnostics, surveillance systems, and operational research for tropical diseases.
 - Implementation science — translating research outputs into policy‑relevant insights for national programs and global partners.
 - Capacity strengthening — training, mentorship, and infrastructure development for genomic and data‑science capabilities.
 
